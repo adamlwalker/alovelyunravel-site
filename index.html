@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Lovely Unravel - Commuter's Mixtape</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="image.png">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="image.png" alt="Commuter's Mixtape Logo" class="logo-img">
+            <h1>A Lovely Unravel</h1>
+        </div>
+        <nav>
+            <a href="#album">Album</a>
+            <a href="#tracks">Tracks</a>
+            <a href="#unravel">Unravel</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <div class="hero-content">
+            <img src="HTrMe3uXAAASmRe.jpeg" alt="Commuter's Mixtape Cover" class="cover-art">
+            <div class="hero-text">
+                <h2>Commuter's Mixtape</h2>
+                <p>Downtempo Indie Rock with Psychedelic Edges</p>
+                <p>10 tracks • 51 minutes</p>
+                <a href="https://ffm.to/00e4dd48019b575794c76900f25c48c25b753a91b9421a18" class="btn primary" target="_blank">Stream Now</a>
+                <button class="btn secondary" onclick="document.getElementById('audio-player').play()">Play Sample</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="album">
+        <h2>The Album</h2>
+        <div class="cassette-display">
+            <img src="image (1).jpg" alt="Cassette Art" class="cassette">
+        </div>
+        <p>A journey through half-remembered places, fluorescent lights, and the beautiful slip of something almost understood. Lyrics that border on the psychedelic — static, grain, unfinished nights, and the motion you couldn't decode.</p>
+    </section>
+
+    <section id="tracks">
+        <h2>Tracklist</h2>
+        <ol class="tracklist">
+            <li>A Lovely Unravel <span>5:34</span></li>
+            <li>Corners I Had Never Known <span>3:33</span></li>
+            <li>The Man I Almost Became <span>5:07</span></li>
+            <li>Love or Something Close <span>5:48</span></li>
+            <li>While I was Sleeping <span>5:26</span></li>
+            <li>Standing at the Beach Again <span>5:10</span></li>
+            <li>Slow Little Dance <span>3:48</span></li>
+            <li>Stay Within <span>4:54</span></li>
+            <li>Practice for a Lifetime <span>5:49</span></li>
+            <li>A Whisper Against the Polished Flow <span>6:00</span></li>
+        </ol>
+        <audio id="audio-player" controls>
+            <source src="A Lovely Unravel.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+        <p class="sample-note">Sample of the title track. Full album available on your preferred streaming service.</p>
+    </section>
+
+    <section id="unravel">
+        <h2>Unravel the Mixtape</h2>
+        <p>Click the tape pieces to peel them away and reveal the face underneath. Each layer brings a line closer.</p>
+        <div class="unravel-container">
+            <img src="image.jpg" alt="Back of head" class="base-image" id="base-img">
+            <div class="tape-overlay" id="tape-layer">
+                <img src="A lovely unravel cover-gigapixel.jpg" alt="Taped face" class="taped-face" id="taped-face">
+            </div>
+            <div class="peel-progress">
+                <div class="progress-bar" id="progress"></div>
+            </div>
+            <div class="lyric-reveal" id="lyric-box">Click to start unraveling...</div>
+        </div>
+        <button class="btn" id="reset-btn">Reset</button>
+    </section>
+
+    <section id="about">
+        <h2>About</h2>
+        <p>A Lovely Unravel is the project of Adam Walker — software engineer, maker, and musician from Western Maryland. Drawing from indie folk roots, lo-fi textures, and psychedelic lyricism, the music explores the moments where the world tilts and something soft and severe breaks through.</p>
+        <p>Influences hover around the Mountain Goats, Okkervil River, and the quiet strangeness of a long commute. The album "Commuter's Mixtape" arrived October 16, 2026.</p>
+        <p><a href="https://x.com/Adamwalkercodes" target="_blank">Follow on X @Adamwalkercodes</a></p>
+        <div class="promo-art">
+            <img src="image.png" alt="Logo">
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 A Lovely Unravel / Adam L. Walker. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
