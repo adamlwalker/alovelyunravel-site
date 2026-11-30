@@ -41,9 +41,32 @@ header {
     gap: 1rem;
 }
 
+.logo-bg {
+    background: linear-gradient(135deg, #f5e6c8 0%, #e8d5b5 100%);
+    padding: 0.4rem 0.6rem;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    display: inline-flex;
+    align-items: center;
+}
+
+.logo-bg.large {
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+    margin: 1rem auto;
+    display: block;
+    width: fit-content;
+}
+
 .logo-img {
     height: 50px;
-    border-radius: 4px;
+    display: block;
+}
+
+.logo-bg.large img {
+    height: auto;
+    max-width: 320px;
+    width: 100%;
 }
 
 h1 {
@@ -285,4 +308,4 @@ footer {
     nav a {
         margin: 0 0.5rem;
     }
-} 
+}

@@ -5,16 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>A Lovely Unravel - Commuter's Mixtape</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="image.png">
+    <link rel="icon" href="mixtape-logo.png">
 </head>
 <body>
     <header>
         <div class="logo">
-            <img src="image.png" alt="Commuter's Mixtape Logo" class="logo-img">
+            <div class="logo-bg">
+                <img src="mixtape-logo.png" alt="Commuter's Mixtape Logo" class="logo-img">
+            </div>
             <h1>A Lovely Unravel</h1>
         </div>
         <nav>
-            <a href="#album">Album</a>
             <a href="#tracks">Tracks</a>
             <a href="#unravel">Unravel</a>
             <a href="#about">About</a>
@@ -23,7 +24,7 @@
 
     <section id="hero">
         <div class="hero-content">
-            <img src="HTrMe3uXAAASmRe.jpeg" alt="Commuter's Mixtape Cover" class="cover-art">
+            <img src="album-cover.jpeg" alt="Commuter's Mixtape Cover" class="cover-art">
             <div class="hero-text">
                 <h2>Commuter's Mixtape</h2>
                 <p>Downtempo Indie Rock with Psychedelic Edges</p>
@@ -32,14 +33,6 @@
                 <button class="btn secondary" onclick="document.getElementById('audio-player').play()">Play Sample</button>
             </div>
         </div>
-    </section>
-
-    <section id="album">
-        <h2>The Album</h2>
-        <div class="cassette-display">
-            <img src="image (1).jpg" alt="Cassette Art" class="cassette">
-        </div>
-        <p>A journey through half-remembered places, fluorescent lights, and the beautiful slip of something almost understood. Lyrics that border on the psychedelic — static, grain, unfinished nights, and the motion you couldn't decode.</p>
     </section>
 
     <section id="tracks">
@@ -57,7 +50,7 @@
             <li>A Whisper Against the Polished Flow <span>6:00</span></li>
         </ol>
         <audio id="audio-player" controls>
-            <source src="A Lovely Unravel.mp3" type="audio/mpeg">
+            <source src="a-lovely-unravel-sample.mp3" type="audio/mpeg">
             Your browser does not support the audio element.
         </audio>
         <p class="sample-note">Sample of the title track. Full album available on your preferred streaming service.</p>
@@ -67,9 +60,9 @@
         <h2>Unravel the Mixtape</h2>
         <p>Click the tape pieces to peel them away and reveal the face underneath. Each layer brings a line closer.</p>
         <div class="unravel-container">
-            <img src="image.jpg" alt="Back of head" class="base-image" id="base-img">
+            <img src="back-of-head.jpg" alt="Back of head" class="base-image" id="base-img">
             <div class="tape-overlay" id="tape-layer">
-                <img src="A lovely unravel cover-gigapixel.jpg" alt="Taped face" class="taped-face" id="taped-face">
+                <img src="taped-face-cover.jpg" alt="Taped face" class="taped-face" id="taped-face">
             </div>
             <div class="peel-progress">
                 <div class="progress-bar" id="progress"></div>
@@ -85,7 +78,9 @@
         <p>Influences hover around the Mountain Goats, Okkervil River, and the quiet strangeness of a long commute. The album "Commuter's Mixtape" arrived October 16, 2026.</p>
         <p><a href="https://x.com/Adamwalkercodes" target="_blank">Follow on X @Adamwalkercodes</a></p>
         <div class="promo-art">
-            <img src="image.png" alt="Logo">
+            <div class="logo-bg large">
+                <img src="mixtape-logo.png" alt="Logo">
+            </div>
         </div>
     </section>
 
